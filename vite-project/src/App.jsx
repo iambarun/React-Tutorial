@@ -1,13 +1,21 @@
-import Demo from "./Demo";
+import Header from './component/Header.jsx';
+import Hero from './component/Hero';
+import Contact from './component/Contact.jsx';
+import Footer from './component/Footer.jsx';
 
 const App = () => {
   return (
     <div>
-     <h1>I am Barun Bhattacharjee</h1>
-     <input type="text" placeholder="My Name" />
-     <button>Submit</button>
-     <Demo />
+      <Header />
+      <Hero />
+      <Contact />
+      <Footer />
+      <h1>{new Date().getFullYear()}</h1>
+      <h1 style={
+        {color: 'red'}
+      }>{new Date().getTime()}</h1> 
     </div>
   )
 }
+
 export default App;
